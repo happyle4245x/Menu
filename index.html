@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Route - Authentic Indian Cuisine</title>
+    <!-- Importing Google Fonts for a sophisticated look: Playfair Display for titles, Roboto for body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset and Global Styles */
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f0ebe4; /* Light Cream background */
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* Menu Container */
+        .menu-container {
+            width: 100%;
+            max-width: 800px;
+            background-color: #fff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            border-radius: 12px;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #cc4e00; /* Deep Orange/Saffron accent line */
+            padding-bottom: 20px;
+        }
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: #8b0000; /* Rich Maroon for title */
+            margin: 0;
+            letter-spacing: 2px;
+        }
+        .tagline {
+            font-size: 1.1rem;
+            color: #666;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        /* Menu Section Styles */
+        .menu-section {
+            margin-bottom: 30px;
+        }
+        .menu-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #cc4e00; /* Deep Orange for section headings */
+            text-transform: uppercase;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        /* --- MENU ITEM STYLES WITH IMAGE --- */
+        .menu-item {
+            display: grid;
+            grid-template-columns: 3fr 1fr; 
+            gap: 15px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px dotted #e0e0e0;
+        }
+        .item-content {
+            grid-column: 1 / 2;
+        }
+        .item-image {
+            grid-column: 2 / 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .item-image img {
+            width: 150px; 
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px; 
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease-in-out; 
+        }
+        .item-image img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+        }
+        /* --- END OF MENU ITEM STYLES --- */
+
+        /* Menu Text Styles */
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        .item-name {
+            font-size: 1.25rem;
+            color: #333;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+        }
+        .item-separator {
+            flex-grow: 1; 
+            border-bottom: 1px dotted #aaa;
+            margin: 0 10px;
+        }
+        .item-price {
+            font-size: 1.25rem;
+            color: #FF9933; /* Changed to Vibrant Saffron/Orange */
+            font-weight: 700;
+        }
+        .item-description {
+            font-size: 0.95rem;
+            color: #777;
+            padding-left: 0; 
+            line-height: 1.4;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .menu-container {
+                padding: 20px;
+            }
+            header h1 {
+                font-size: 2.5rem;
+            }
+            .menu-section h2 {
+                font-size: 1.6rem;
+            }
+            /* Stack content and image on mobile */
+            .menu-item {
+                grid-template-columns: 1fr; 
+                gap: 10px;
+            }
+            /* Move image to the top on mobile */
+            .item-image {
+                order: -1; 
+            }
+            .item-image img {
+                width: 100%; 
+                height: 200px;
+            }
+            .item-separator {
+                display: none; 
+            }
+            .item-price {
+                margin-top: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <!-- Main Header -->
+        <header>
+            <h1>The Spice Route</h1>
+            <p class="tagline">Authentic Indian Cuisine, Crafted with Traditional Spices</p>
+        </header>
+
+        <!-- Starters Section -->
+        <main>
+            <section class="menu-section">
+                <h2>Starters</h2>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Vegetable Samosa</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹250</span>
+                        </div>
+                        <p class="item-description">Crispy pastry filled with spiced potatoes and peas. Served with mint and tamarind chutneys.</p>
+                    </div>
+                    <!-- Placeholder Image for Samosa -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.15 PM.jpeg" alt="Image of Vegetable Samosa">
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Pani Puri</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹280</span>
+                        </div>
+                        <p class="item-description">Hollow crisp spheres filled with spicy tamarind water, potatoes, chaat masala, and chickpeas.</p>
+                    </div>
+                    <!-- Placeholder Image for Pani Puri -->
+                    <div class="item-image">
+                         <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.14 PM.jpeg" alt="Image of Pani Puri">
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Achari Paneer Tikka</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹390</span>
+                        </div>
+                        <p class="item-description">Cottage cheese cubes marinated in pickling spices and yogurt, skewered with vegetables and grilled in a tandoor.</p>
+                    </div>
+                    <!-- Placeholder Image for Paneer Tikka -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.14 PM (1).jpeg" alt="Image of Achari Paneer Tikka">
+                    </div>
+                </div>
+
+            </section>
+            
+            <!-- Main Courses Section -->
+            <section class="menu-section">
+                <h2>Main Courses</h2>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Butter Chicken</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹580</span>
+                        </div>
+                        <p class="item-description">Tender chicken pieces cooked in a creamy tomato sauce, flavored with fenugreek and a hint of spice.</p>
+                    </div>
+                    <!-- Placeholder Image for Butter Chicken -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.14 PM (2).jpeg" alt="Image of Butter Chicken">
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Palak Paneer (V)</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹490</span>
+                        </div>
+                        <p class="item-description">Freshly pureed spinach cooked with cubes of soft cottage cheese, tempered with garlic and spices.</p>
+                    </div>
+                    <!-- Placeholder Image for Palak Paneer -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.13 PM.jpeg" alt="Image of Palak Paneer">
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Vegetable Biryani (V)</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹450</span>
+                        </div>
+                        <p class="item-description">Aromatic basmati rice layered with mixed vegetables, saffron, and whole spices. Served with raita.</p>
+                    </div>
+                    <!-- Placeholder Image for Vegetable Biryani -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.13 PM (1).jpeg" alt="Image of Vegetable Biryani">
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Mutton Rogan Josh</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹750</span>
+                        </div>
+                        <p class="item-description">A Kashmiri delicacy of tender lamb cooked in a rich, flavorful red gravy with mild spices.</p>
+                    </div>
+                    <!-- Placeholder Image for Mutton Rogan Josh -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.30.30 PM.jpeg" alt="Image of Mutton Rogan Josh">
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Desserts Section -->
+            <section class="menu-section">
+                <h2>Sweets (Mithai)</h2>
+                
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Gulab Jamun</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹190</span>
+                        </div>
+                        <p class="item-description">Deep-fried milk solids dumplings soaked in a rose-flavored sugar syrup. Served warm.</p>
+                    </div>
+                    <!-- Placeholder Image for Gulab Jamun -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.13 PM (2).jpeg" alt="Image of Gulab Jamun">
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="item-content">
+                        <div class="item-header">
+                            <span class="item-name">Rasgulla</span>
+                            <span class="item-separator"></span>
+                            <span class="item-price">₹160</span>
+                        </div>
+                        <p class="item-description">Spongy cottage cheese balls soaked in chilled light sugar syrup.</p>
+                    </div>
+                    <!-- Placeholder Image for Rasgulla -->
+                    <div class="item-image">
+                        <img src="C:\Users\HARSHIT\Downloads\WhatsApp Image 2025-09-30 at 5.22.12 PM.jpeg" alt="Image of Rasgulla">
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Footer / Disclaimer -->
+        <footer>
+            <p style="text-align: center; font-size: 0.85rem; color: #777; margin-top: 30px;">
+                (V) indicates Vegetarian option. Please inform your server of any allergies.
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>
